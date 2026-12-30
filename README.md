@@ -77,4 +77,6 @@ This standalone CLI adapts the [EG3 native indexer](https://github.com/twlab/eg3
 
 Another option is GMOD’s [gbz-haplotype-index](https://github.com/GMOD/gbz-haplotype-index). The projects use different schemas. Match the index to your reader.
 
-The EG3-derived code retains the [Washington University noncommercial license](LICENSE.txt). The [bundled example](examples/README.md) retains its [upstream MIT notice](examples/LICENSE.txt).
+## License
+
+The standalone indexer and its documentation are available under the [MIT License](LICENSE.txt). The [example graph](examples/README.md) retains the [upstream MIT notice](examples/LICENSE.txt) from Jouni Sirén and contributors. The [WashU Epigenome Browser](https://github.com/twlab/eg3/blob/main/LICENSE.txt) is licensed separately.
