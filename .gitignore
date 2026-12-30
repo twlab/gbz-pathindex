@@ -1,0 +1,5 @@
+*.db
+*.db-*
+!examples/micb-kir3dl1.gbz.db
+.gbz-pathindex-*/
+.DS_Store
